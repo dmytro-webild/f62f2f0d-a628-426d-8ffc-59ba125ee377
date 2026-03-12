@@ -149,8 +149,8 @@ export default function LandingPage() {
           imageSrc="http://img.b2bpic.net/free-vector/login-page-template-design-dark-theme-website-application_1017-33515.jpg"
           mediaAnimation="slide-up"
           mediaPosition="right"
-          inputPlaceholder="Enter your email for drops"
-          buttonText="Notify Me"
+          inputPlaceholder="Enter email for exclusive drops"
+          buttonText="Get Early Access"
           termsText="We respect your privacy. Unsubscribe anytime."
         />
       </div>
