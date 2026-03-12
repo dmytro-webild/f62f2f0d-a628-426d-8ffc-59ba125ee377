@@ -42,7 +42,7 @@ export default function LandingPage() {
       <div id="hero" data-section="hero">
         <HeroCentered
           title="NOYX WORLD"
-          description="A streetwear movement built on discipline, identity, and raw street culture. Built in Silence. Worn with Purpose."
+          description="Own pieces that define your identity, not trends. A streetwear movement built on discipline, identity, and raw street culture. Built in Silence. Worn with Purpose."
           background={{ variant: "downward-rays-static" }}
           avatars={[
             {
