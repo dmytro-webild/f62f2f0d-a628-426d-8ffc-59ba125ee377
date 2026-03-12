@@ -106,19 +106,19 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              title: "Identity Over Hype",              description: "We reject trends. We create lanes. Your style should reflect who you are, not what's popular.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg",              imageAlt: "concrete texture dark urban background"
+              title: "Identity Over Hype",              description: "We reject trends. We create lanes. Your style should reflect who you are, not what's popular.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg?_wi=1",              imageAlt: "concrete texture dark urban background"
             },
             {
               id: 2,
-              title: "Move Different",              description: "Quiet confidence beats loud noise. We move with purpose, discipline, and intention.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg",              imageAlt: "concrete texture dark urban background"
+              title: "Move Different",              description: "Quiet confidence beats loud noise. We move with purpose, discipline, and intention.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg?_wi=2",              imageAlt: "concrete texture dark urban background"
             },
             {
               id: 3,
-              title: "Built With Purpose",              description: "Every piece tells a story. Rooted in Nigerian street culture with a global vision.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg",              imageAlt: "concrete texture dark urban background"
+              title: "Built With Purpose",              description: "Every piece tells a story. Rooted in Nigerian street culture with a global vision.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg?_wi=3",              imageAlt: "concrete texture dark urban background"
             },
             {
               id: 4,
-              title: "Not For Everyone",              description: "NOYX WORLD is for the independent thinker, the creative rebel, the underdog who refuses to blend in.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg",              imageAlt: "concrete texture dark urban background"
+              title: "Not For Everyone",              description: "NOYX WORLD is for the independent thinker, the creative rebel, the underdog who refuses to blend in.",              imageSrc: "http://img.b2bpic.net/free-photo/man-brown-jacket-sitting-brown-wooden-bench-daytime_410324-117.jpg?_wi=4",              imageAlt: "concrete texture dark urban background"
             }
           ]}
         />
